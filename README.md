@@ -73,14 +73,3 @@ The dashboard contains two pages:
 **Note:** The production-reduction scenario is an analytical simulation. It does not establish actual savings or confirm that a 25% production reduction would be suitable in practice. The dataset also contains quantities expressed in liters and kilograms, so combined quantity totals should be interpreted cautiously.
 
 
-
-Dairy-Sales-Analysis/
-│
-├── README.md
-├── dairy_analysis.ipynb
-├── dairy_dataset.csv
-├── dashboard/
-│   ├── dashboard.pbix
-│   └── screenshots/
-│
-└── visuals/
